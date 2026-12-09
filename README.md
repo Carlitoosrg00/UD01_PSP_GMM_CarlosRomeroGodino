@@ -1,4 +1,5 @@
 🚀 GMM-Java - Gestor Multiproceso Multiplataforma
+
 Proyecto desarrollado para la asignatura Programación de Servicios y Procesos (PSP).
 
 GMM-Java es una aplicación de consola desarrollada en Java que permite analizar, ejecutar y gestionar procesos, supervisar la ejecución de programas, procesar ficheros en paralelo, estudiar dependencias mediante el algoritmo de Bernstein y comparar distintos algoritmos de planificación de CPU.
